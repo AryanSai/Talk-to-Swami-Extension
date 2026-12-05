@@ -1,15 +1,36 @@
 {
   "manifest_version": 3,
   "name": "Talk to Swami",
-  "version": "1.0",
-  "description": "Your virtual chit box for receiving messages from Bhagwan Sri Sathya Sai Baba.",
+  "version": "2.0",
+  "description": "Your 3D virtual chit box for receiving messages from Bhagwan Sri Sathya Sai Baba.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
   "icons": {
-    "16": "logo.png",
-    "48": "logo.png",
-    "128": "logo.png"
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
   },
   "action": {
-    "default_icon": "logo.png",
-    "default_popup": "popup.html"
-  }
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Talk to Swami — Pick a Chit"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "logo.png"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
 }
